@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0d0a08" />
+  <title>Fordy's Kitchen — Spice, Forged.</title>
+  <meta name="description" content="Fordy's Kitchen — small-batch spice blends, rubs and seasonings hand-built for people who actually give a damn about flavour." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Fordy's Kitchen — Spice, Forged." />
+  <meta property="og:description" content="Small-batch spice blends for people who give a damn about flavour." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Grain overlay -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Nav -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__brand">
+      <span class="nav__mark">FK</span>
+      <span class="nav__name">Fordy's Kitchen</span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#range">The Range</a>
+      <a href="#story">Story</a>
+      <a href="#heat">Heat Scale</a>
+      <a href="#join">Join</a>
+    </nav>
+    <a href="#range" class="btn btn--ghost nav__cta">Shop the heat</a>
+    <button class="nav__burger" id="burger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="hero__inner">
+      <p class="eyebrow reveal">Small-batch · Hand-blended · No filler</p>
+      <h1 class="hero__title">
+        <span class="reveal" style="--d:0">Spice,</span>
+        <span class="reveal hero__accent" style="--d:1">forged.</span>
+      </h1>
+      <p class="hero__sub reveal" style="--d:2">
+        Fordy's Kitchen builds seasonings the slow way — toasted, ground and
+        balanced in tiny batches until they punch above every shelf-stable
+        jar you've ever owned. Open one. Your kitchen will never smell beige again.
+      </p>
+      <div class="hero__actions reveal" style="--d:3">
+        <a href="#range" class="btn btn--solid">Explore the range</a>
+        <a href="#story" class="btn btn--line">Why we exist</a>
+      </div>
+      <div class="hero__stats reveal" style="--d:4">
+        <div><strong data-count="100">0</strong><span>% real spice</span></div>
+        <div><strong data-count="14">0</strong><span>signature blends</span></div>
+        <div><strong data-count="0">0</strong><span>anti-caking junk</span></div>
+      </div>
+    </div>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>SMOKED PAPRIKA</span><span>★</span><span>TOASTED CUMIN</span><span>★</span>
+        <span>SCOTCH BONNET</span><span>★</span><span>BLACK GARLIC</span><span>★</span>
+        <span>WILD FENNEL</span><span>★</span><span>SUMAC</span><span>★</span>
+        <span>SMOKED PAPRIKA</span><span>★</span><span>TOASTED CUMIN</span><span>★</span>
+        <span>SCOTCH BONNET</span><span>★</span><span>BLACK GARLIC</span><span>★</span>
+        <span>WILD FENNEL</span><span>★</span><span>SUMAC</span><span>★</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Range -->
+  <section class="range" id="range">
+    <div class="section-head reveal">
+      <p class="eyebrow">The Range</p>
+      <h2>Pick your weapon.</h2>
+      <p class="section-head__sub">Six blends doing the heavy lifting in kitchens that
+        refuse to be boring. Each one tuned for one job — and absolutely nailing it.</p>
+    </div>
+
+    <div class="cards">
+      <!-- cards injected by JS, fallback static here -->
+    </div>
+  </section>
+
+  <!-- Heat scale -->
+  <section class="heat" id="heat">
+    <div class="heat__inner">
+      <div class="section-head section-head--left reveal">
+        <p class="eyebrow">Heat Scale</p>
+        <h2>From gentle warmth to <span class="hot">honest danger.</span></h2>
+        <p class="section-head__sub">No mystery numbers. Drag the slider — see exactly
+          what you're signing up for before it hits the pan.</p>
+      </div>
+
+      <div class="meter reveal">
+        <input type="range" min="1" max="5" value="3" id="heatRange" class="meter__range" aria-label="Heat level" />
+        <div class="meter__bar"><div class="meter__fill" id="heatFill"></div></div>
+        <div class="meter__readout">
+          <span class="meter__flames" id="heatFlames">🌶️🌶️🌶️</span>
+          <div>
+            <strong id="heatName">Proper Warm</strong>
+            <p id="heatDesc">A confident kick that wakes the dish up without stealing the show.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section class="story" id="story">
+    <div class="story__media reveal" aria-hidden="true">
+      <div class="story__jar"><span>FK</span></div>
+    </div>
+    <div class="story__copy">
+      <p class="eyebrow reveal">The Story</p>
+      <h2 class="reveal">It started with a binned spice rack.</h2>
+      <p class="reveal">Fordy got fed up. Half-empty jars, dust where flavour should be,
+        ingredient lists longer than the recipe. So he started toasting and grinding his
+        own — first for Sunday cooks, then for mates who kept "borrowing" the jars and
+        never giving them back.</p>
+      <p class="reveal">Today every blend is still made in small batches, dated, and
+        sealed the day it's ground. No warehouse sitting. No anti-caking agents. No
+        filler bulking out the bag. Just spice that tastes like someone cared — because
+        someone did.</p>
+      <ul class="story__points reveal">
+        <li>Toasted &amp; ground to order</li>
+        <li>Sealed the day it's made</li>
+        <li>Sourced direct, traced honestly</li>
+        <li>Recyclable everything</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Join / CTA -->
+  <section class="join" id="join">
+    <div class="join__inner reveal">
+      <h2>Get first dibs on every drop.</h2>
+      <p>New blends sell out fast. Join the list for early access, recipes worth
+        cooking, and the odd discount code we probably shouldn't send.</p>
+      <form class="join__form" id="joinForm" novalidate>
+        <input type="email" id="email" placeholder="you@hungry.com" aria-label="Email address" required />
+        <button type="submit" class="btn btn--solid">Count me in</button>
+      </form>
+      <p class="join__note" id="joinNote">No spam. Just spice. Unsubscribe anytime.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="foot">
+    <div class="foot__top">
+      <div class="foot__brand">
+        <span class="nav__mark">FK</span>
+        <p>Fordy's Kitchen — spice, forged the slow way.</p>
+      </div>
+      <nav class="foot__cols" aria-label="Footer">
+        <div>
+          <h4>Shop</h4>
+          <a href="#range">The Range</a>
+          <a href="#range">Bundles</a>
+          <a href="#range">Gift sets</a>
+        </div>
+        <div>
+          <h4>Brand</h4>
+          <a href="#story">Story</a>
+          <a href="#heat">Heat Scale</a>
+          <a href="#join">Newsletter</a>
+        </div>
+        <div>
+          <h4>Say hi</h4>
+          <a href="#">Instagram</a>
+          <a href="#">TikTok</a>
+          <a href="#">hello@fordyskitchen.com</a>
+        </div>
+      </nav>
+    </div>
+    <div class="foot__bottom">
+      <span>© <span id="year">2026</span> Fordy's Kitchen. All flavour reserved.</span>
+      <span>Made with chilli-stained fingers.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
